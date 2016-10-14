@@ -24,3 +24,5 @@ You mostly will require only a couple lines of code to start working with this A
      // Get the seatplans from the service 
             SeatsIo.ChartService seatplanService = new SeatsIo.ChartService();
             var seatPlans = seatplanService.List(secretKey);
+
+This part of code return a list of all seatplans you have created under the secretkey.
